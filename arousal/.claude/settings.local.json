@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/honeynaps/data/HN_DATA_RWA&BR/RWA/EBX/**)",
+      "Bash(ls:*)",
+      "Read(//home/honeynaps/data/**)",
+      "Bash(chmod:*)",
+      "Bash(python:*)",
+      "Bash(head:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
